@@ -1,0 +1,10 @@
+name: tika
+description: Dart wrapper around the Apache Tika CLI for extracting document text.
+version: 1.0.1
+repository: https://github.com/ArcaneArts/tika
+environment:
+  sdk: ^3.11.0
+dependencies:
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
